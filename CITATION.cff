@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this system or method, please cite it as below."
+type: software
+title: "Revenue Forecasting Engine"
+authors:
+  - family-names: "Karim"
+    given-names: "Athar"
+repository-code: "https://github.com/athar-karim/revenue-forecasting-engine"
+url: "https://athar-karim.github.io/forecasting-engine/"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-18"

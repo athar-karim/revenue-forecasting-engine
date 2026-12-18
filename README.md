@@ -37,6 +37,16 @@ Top-down revenue forecasts hide where the number comes from. When a client ramps
 
 **Screens in the Demo:** FY27 Forecast · Client Review · Backtest Accuracy · Engine Settings · How It Works
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Line-Level FY27 Forecast** | Every client × price item line forecast for each month left in the fiscal year, with an expected range. |
+| **Backtest WAPE** | Weighted absolute percentage error from re-forecasting every past month 1 to 12 months ahead using only what was known at the time. |
+| **WAPE vs Holding the Last Month Flat** | Backtest accuracy compared with a naïve forecast that holds the last month flat. |
+| **Run-Rate Forecast** | Each line held at its latest month, one-off reversals removed, plus a capped client growth allowance learned from history. |
+| **Movement from Run Rate** | Lines that move most away from the run rate, flagged for review. |
+
 ## How It Works
 
 ```text
